@@ -1,0 +1,9 @@
+{
+  "name": "jelly-build-in-public",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JellyJelly Build in Public — daily nudge subscription site",
+  "scripts": {
+    "dev": "npx vercel dev"
+  }
+}
